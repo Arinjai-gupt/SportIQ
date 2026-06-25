@@ -4,9 +4,8 @@ __pycache__/
 .ipynb_checkpoints/
 data/raw/*
 !data/raw/games.csv
-*.pkl
+data/processed/*.npy
 *.joblib
-*.npy
 .env
 .DS_Store
 venv/

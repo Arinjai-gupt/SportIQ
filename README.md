@@ -10,7 +10,7 @@
 SportIQ predicts the **home team's final score** in an NBA game using pre-game and in-game statistics. All models are implemented entirely from scratch — **no sklearn for core algorithms**.
 
 ### Live Demo
-> Deploy to Streamlit Cloud → `streamlit run app/streamlit_app.py`
+> https://sportiq27.streamlit.app/
 
 ---
 
@@ -71,7 +71,7 @@ SportIQ/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/SportIQ.git
+git clone https://github.com/Arinjai-gupt/SportIQ.git
 cd SportIQ
 
 # 2. Install dependencies
@@ -142,9 +142,9 @@ Seven NBA-domain interaction features were added:
 ## 📝 Submission Info
 
 **Internship:** LaunchED Global · Machine Learning Domain  
-**Deadline:** 30th June 2026  
+**Deadline:** 07th July 2026  
 **Capstone Option:** Option 1 — Custom Regression Models Using NumPy
 
 ---
 
-*Built with ❤️ using NumPy · No sklearn for core models · LaunchED Global 2026*
+*Built with dedication using NumPy · No sklearn for core models · LaunchED Global 2026*
